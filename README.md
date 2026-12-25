@@ -27,6 +27,7 @@ I like taking a problem, trying more than one way to solve it, and actually meas
 - 🔹 **CiteLens AI** — a retrieval-augmented Q&A system for PDF documents where every answer comes with a verbatim quote and the exact page it came from, with cross-lingual (Arabic/English) semantic search. [`View repo →`](https://github.com/MohammedBDE/CiteLens-AI)
 - 🔹 **SupportHub AI** — a support ticket system that classifies incoming tickets, retrieves the most relevant knowledge-base articles, and drafts a grounded reply for an agent to review and send. [`View repo →`](https://github.com/MohammedBDE/SupportHub-AI)
 - 🔹 **SmartShop Agent** — an agentic shopping assistant for a small online clothing shop. A router sends every question to the right path (RAG over a pgvector knowledge base, live stock and discount tools, or the LLM), and the UI shows the route, sources and tool call behind each answer. Built with Flask, PostgreSQL + pgvector and LangChain. [`View repo →`](https://github.com/MohammedBDE/SmartShop-Agent)
+- 🔹 **RAGProbe** — an evaluation platform for RAG applications: it runs a test set against any RAG app, measures retrieval, correctness, faithfulness and citations in Arabic, Hebrew and English, and fails the pull request when quality drops. Tested on CiteLens AI, where harder questions exposed a retrieval weakness that easy ones missed. Built with Python, FastAPI, Streamlit and the Claude API. [`View repo →`](https://github.com/MohammedBDE/RAGProbe)
 
 ## 🎯 Currently
 
